@@ -15,22 +15,25 @@ I work with **Zorin OS, Linux Mint, Debian, Arch Linux, and CentOS**.
 
 ## Programming languages
 
-I use **Python** for scripting and data analysis, know the basics of **C++**, and practice **JavaScript** in [JS_LE1](https://github.com/NikaTsulaia404/JS_LE1).
+I use **Python** for scripting and data analysis, know the basics of **C++**, and practice **JavaScript** through coding exercises.
 
 ![Python, C++, and JavaScript logos](./programming-languages.svg)
 
-## From my repositories
+## Networking, tools & IT support
 
-- [Python screen recorder](https://github.com/NikaTsulaia404/Screen_Recorder.py/blob/master/main.py) captures the desktop with PyAutoGUI and writes the frames to a video with OpenCV.
-- [LearningTasks](https://github.com/NikaTsulaia404/LearningTasks) collects my programming exercises and small projects, including Snake, Hangman, and a calculator.
+![Networking, Python tools, virtualization, IT support, and Linux studies](./technical-skills.svg)
 
-I also worked with a team to build a project during a 2026 hackathon, where we shared the work and solved problems on a tight schedule.
+<details>
+<summary>Skills in text</summary>
 
-## What I work with
+- **Networking** — TCP/IP, DNS, DHCP, HTTP/HTTPS, and basic connection troubleshooting.
+- **Python tools** — Flask, Pandas, and NumPy.
+- **Virtualization** — VirtualBox and VMware Fusion.
+- **IT support & security** — System configuration, technical documentation, and phishing analysis fundamentals.
+- **Currently learning** — RHEL-based Linux distributions, FreeBSD, and networking fundamentals.
 
-| Area | Tools and topics |
-| --- | --- |
-| **Virtualization** | VirtualBox, VMware Fusion |
-| **Networking** | TCP/IP, DNS, DHCP, HTTP/HTTPS, basic connection troubleshooting |
-| **Python tools** | Flask, Pandas, NumPy |
-| **IT support & security** | System configuration, technical documentation, phishing analysis fundamentals |
+</details>
+
+## Hackathon experience
+
+I worked with a team to build a project during a 2026 hackathon. We shared the work and solved problems on a tight schedule.
