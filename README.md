@@ -7,6 +7,12 @@ I'm a computer science student interested in Linux, networking, and IT support. 
 > **Currently learning**  
 > I'm studying Linux distributions based on **Red Hat Enterprise Linux (RHEL)**. I'm also getting familiar with FreeBSD and building on my networking fundamentals.
 
+## Linux distributions I work with
+
+I work with **Zorin OS, Linux Mint, Debian, Arch Linux, and CentOS**.
+
+![Logos of the five Linux distributions listed above](./linux-distributions.svg)
+
 ## From my repositories
 
 - [Python screen recorder](https://github.com/NikaTsulaia404/Screen_Recorder.py/blob/master/main.py) captures the desktop with PyAutoGUI and writes the frames to a video with OpenCV.
@@ -18,7 +24,7 @@ I also worked with a team to build a project during a 2026 hackathon, where we s
 
 | Area | Tools and topics |
 | --- | --- |
-| **Linux & virtualization** | Debian-based distributions, VirtualBox, VMware Fusion |
+| **Virtualization** | VirtualBox, VMware Fusion |
 | **Networking** | TCP/IP, DNS, DHCP, HTTP/HTTPS, basic connection troubleshooting |
 | **Programming** | Python, Flask, Pandas, NumPy, basic C++ |
 | **IT support & security** | System configuration, technical documentation, phishing analysis fundamentals |
