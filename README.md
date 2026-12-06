@@ -13,6 +13,12 @@ I work with **Zorin OS, Linux Mint, Debian, Arch Linux, and CentOS**.
 
 ![Logos of the five Linux distributions listed above](./linux-distributions.svg)
 
+## Programming languages
+
+I use **Python** for scripting and data analysis, know the basics of **C++**, and practice **JavaScript** in [JS_LE1](https://github.com/NikaTsulaia404/JS_LE1).
+
+![Python, C++, and JavaScript logos](./programming-languages.svg)
+
 ## From my repositories
 
 - [Python screen recorder](https://github.com/NikaTsulaia404/Screen_Recorder.py/blob/master/main.py) captures the desktop with PyAutoGUI and writes the frames to a video with OpenCV.
@@ -26,5 +32,5 @@ I also worked with a team to build a project during a 2026 hackathon, where we s
 | --- | --- |
 | **Virtualization** | VirtualBox, VMware Fusion |
 | **Networking** | TCP/IP, DNS, DHCP, HTTP/HTTPS, basic connection troubleshooting |
-| **Programming** | Python, Flask, Pandas, NumPy, basic C++ |
+| **Python tools** | Flask, Pandas, NumPy |
 | **IT support & security** | System configuration, technical documentation, phishing analysis fundamentals |
