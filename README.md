@@ -1,30 +1,24 @@
-# Hi, I'm Nika 👋
+![Nika — From the shell to the network](./profile-cover.svg)
 
-I'm a computer science student interested in **Linux, networking, and IT support**. I use Python for scripting and data analysis, and I've worked with Flask for web development.
+# Hi, I'm Nika
 
-## 🐧 Linux & virtualization
+I'm a computer science student interested in Linux, networking, and IT support. I use Python for scripting and data analysis, and I've worked with Flask for web development.
 
-![Linux](https://img.shields.io/badge/Linux-252B36?style=for-the-badge&logo=linux&logoColor=FCC624) ![Debian](https://img.shields.io/badge/Debian-A80030?style=for-the-badge&logo=debian&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-164F78?style=for-the-badge&logo=virtualbox&logoColor=white) ![VMware Fusion](https://img.shields.io/badge/VMware%20Fusion-416028?style=for-the-badge&logo=vmware&logoColor=white)
+> **Currently learning**  
+> I'm studying Linux distributions based on **Red Hat Enterprise Linux (RHEL)**. I'm also getting familiar with FreeBSD and building on my networking fundamentals.
 
-I work with Debian-based Linux distributions and use VirtualBox and VMware Fusion for virtualization.
+## From my repositories
 
-## 💻 Programming
+- [Python screen recorder](https://github.com/NikaTsulaia404/Screen_Recorder.py/blob/master/main.py) captures the desktop with PyAutoGUI and writes the frames to a video with OpenCV.
+- [LearningTasks](https://github.com/NikaTsulaia404/LearningTasks) collects my programming exercises and small projects, including Snake, Hangman, and a calculator.
 
-![Python](https://img.shields.io/badge/Python-235A81?style=for-the-badge&logo=python&logoColor=FFD43B) ![Flask](https://img.shields.io/badge/Flask-16635D?style=for-the-badge&logo=flask&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-563386?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-344C9A?style=for-the-badge&logo=numpy&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+I also worked with a team to build a project during a 2026 hackathon, where we shared the work and solved problems on a tight schedule.
 
-I use Pandas and NumPy for data analysis and know the basics of C++.
+## What I work with
 
-## 🌐 Networking & IT support
-
-- **Networking:** TCP/IP, DNS, DHCP, HTTP/HTTPS, and basic connection troubleshooting.
-- **IT support & security:** System configuration, technical documentation, and phishing analysis fundamentals.
-
-## 📚 Currently learning
-
-![RHEL-based Linux](https://img.shields.io/badge/RHEL--based%20Linux-B71923?style=for-the-badge&logo=redhat&logoColor=white) ![FreeBSD](https://img.shields.io/badge/FreeBSD-962B41?style=for-the-badge&logo=freebsd&logoColor=white)
-
-I'm currently learning **Linux distributions based on Red Hat Enterprise Linux (RHEL)**. I'm also getting familiar with FreeBSD and building on my networking fundamentals.
-
-## 🤝 Hackathon experience
-
-I worked with a team to build a project during a 2026 hackathon. It gave me practice solving problems and collaborating under a tight deadline.
+| Area | Tools and topics |
+| --- | --- |
+| **Linux & virtualization** | Debian-based distributions, VirtualBox, VMware Fusion |
+| **Networking** | TCP/IP, DNS, DHCP, HTTP/HTTPS, basic connection troubleshooting |
+| **Programming** | Python, Flask, Pandas, NumPy, basic C++ |
+| **IT support & security** | System configuration, technical documentation, phishing analysis fundamentals |
