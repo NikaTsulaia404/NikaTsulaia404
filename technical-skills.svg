@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="1307" viewBox="0 0 1050 1307" role="img" aria-labelledby="title desc">
+  <title id="title">Networking, tools, and IT support</title>
+  <desc id="desc">Five panels for networking, Python tools, virtualization, IT support and security, and current Linux and FreeBSD studies.</desc>
+  <!-- Product logo paths sourced from https://github.com/simple-icons/simple-icons/tree/develop/icons. -->
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#171528"/>
+      <stop offset="1" stop-color="#27233D"/>
+    </linearGradient>
+  </defs>
+  <g font-family="system-ui, sans-serif">
+    <g transform="translate(0 0)">
+      <rect x="1" y="1" width="1048" height="249" rx="23" fill="url(#panel)" stroke="#555071" stroke-width="2"/>
+      <path d="M37 47h25" stroke="#80F1C9" stroke-width="3" stroke-linecap="round"/>
+      <text x="80" y="57" fill="#80F1C9" font-size="36" font-weight="700">Networking</text>
+      <path d="M31 132h988" stroke="#8274AC" stroke-opacity="0.68" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <g transform="translate(105 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#80F1C9" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#80F1C9" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#80F1C9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="m3 8 9-4 9 4-9 4-9-4Zm0 4 9 4 9-4M3 16l9 4 9-4"/></g></g>
+        <path d="M0 181v8" stroke="#80F1C9" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">TCP/IP</text>
+      </g>
+      <g transform="translate(315 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#80CAFF" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#80CAFF" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#80CAFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g></g>
+        <path d="M0 181v8" stroke="#80CAFF" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">DNS</text>
+      </g>
+      <g transform="translate(525 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#CDB9FF" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#CDB9FF" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#CDB9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M3 7h15m-4-4 4 4-4 4M21 17H6m4-4-4 4 4 4"/></g></g>
+        <path d="M0 181v8" stroke="#CDB9FF" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">DHCP</text>
+      </g>
+      <g transform="translate(735 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#FFB98B" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#FFB98B" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#FFB98B" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></g></g>
+        <path d="M0 181v8" stroke="#FFB98B" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">HTTP / HTTPS</text>
+      </g>
+      <g transform="translate(945 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#A9D77F" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#A9D77F" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#A9D77F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 12l2-2 2 1 2-3"/></g></g>
+        <path d="M0 181v8" stroke="#A9D77F" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">Troubleshooting</text>
+      </g>
+    </g>
+    <g transform="translate(0 264)">
+      <rect x="1" y="1" width="1048" height="249" rx="23" fill="url(#panel)" stroke="#555071" stroke-width="2"/>
+      <path d="M37 47h25" stroke="#80CAFF" stroke-width="3" stroke-linecap="round"/>
+      <text x="80" y="57" fill="#80CAFF" font-size="36" font-weight="700">Python tools</text>
+      <path d="M31 132h988" stroke="#8274AC" stroke-opacity="0.68" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <g transform="translate(175 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#80F1C9" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#80F1C9" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><path fill="#80F1C9" d="M10.773 2.878c-.013 1.434.322 4.624.445 5.734l-8.558 3.83c-.56-.959-.98-2.304-1.237-3.38l-.06.027c-.205.09-.406.053-.494-.088l-.011-.018-.82-1.506c-.058-.105-.05-.252.024-.392a.78.78 0 0 1 .358-.331l9.824-4.207c.146-.064.299-.063.4.004.106.062.127.128.13.327Zm.68 7c.523 1.97.675 2.412.832 2.818l-7.263 3.7a19.35 19.35 0 0 1-1.81-2.83l8.24-3.689Zm12.432 8.786h.003c.283.402-.047.657-.153.698l-.947.37c.037.125.035.319-.217.414l-.736.287c-.229.09-.398-.059-.42-.2l-.025-.125c-4.427 1.784-7.94 1.685-10.696.647-1.981-.745-3.576-1.983-4.846-3.379l6.948-3.54c.721 1.431 1.586 2.454 2.509 3.178 2.086 1.638 4.415 1.712 5.793 1.563l-.047-.233c-.015-.077.007-.135.086-.165l.734-.288a.302.302 0 0 1 .342.086l.748-.288a.306.306 0 0 1 .341.086l.583.89Z"/></g>
+        <path d="M0 181v8" stroke="#80F1C9" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">Flask</text>
+      </g>
+      <g transform="translate(525 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#CDB9FF" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#CDB9FF" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><path fill="#CDB9FF" d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z"/></g>
+        <path d="M0 181v8" stroke="#CDB9FF" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">Pandas</text>
+      </g>
+      <g transform="translate(875 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#80CAFF" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#80CAFF" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><path fill="#80CAFF" d="M10.315 4.876L6.3048 2.8517l-4.401 2.1965 4.1186 2.0683zm1.8381.9277l4.2045 2.1223-4.3622 2.1906-4.125-2.0718zm5.6153-2.9213l4.3193 2.1658-3.863 1.9402-4.2131-2.1252zm-1.859-.9329L12.021 0 8.1742 1.9193l4.0068 2.0208zm-3.0401 16.7443V24l4.7107-2.3507-.0053-5.3085zm4.7037-4.2057l-.0052-5.2528-4.6985 2.3356v5.2546zm5.6553-.9845v5.327l-4.0178 2.0052-.0029-5.3028zm0-1.8626V6.4214l-4.0253 2.001.0034 5.2633zM11.2062 11.571L8.0333 9.9756v6.895s-3.8804-8.2564-4.2399-8.998c-.0463-.0957-.2371-.2007-.2858-.2262C2.8118 7.2812.773 6.2485.773 6.2485V18.43l2.8204 1.5076v-6.3674s3.8392 7.3775 3.878 7.458c.0389.0807.4245.8582.8362 1.1314.5485.363 2.8992 1.7766 2.8992 1.7766z"/></g>
+        <path d="M0 181v8" stroke="#80CAFF" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">NumPy</text>
+      </g>
+    </g>
+    <g transform="translate(0 528)">
+      <rect x="1" y="1" width="1048" height="249" rx="23" fill="url(#panel)" stroke="#555071" stroke-width="2"/>
+      <path d="M37 47h25" stroke="#CDB9FF" stroke-width="3" stroke-linecap="round"/>
+      <text x="80" y="57" fill="#CDB9FF" font-size="36" font-weight="700">Virtualization</text>
+      <path d="M31 132h988" stroke="#8274AC" stroke-opacity="0.68" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <g transform="translate(263 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#80CAFF" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#80CAFF" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><path fill="#80CAFF" d="M0 1.758 5.182 20c.129.455.25.691.421.945.063.092.13.179.202.264.173.204.37.378.59.525.243.163.49.286.763.371.324.1.61.137.99.137h4.327l1.918-6.615h6.798v3.699a.11.11 0 0 1-.109.11h-4.88l-.813 2.806h5.654a2.92 2.92 0 0 0 1.95-.725A2.903 2.903 0 0 0 24 19.285v-6.47H12.28l-1.919 6.614H7.937L3.715 4.564h2.922l1.546 5.444H11.1l-2.343-8.25zm15.496 0-2.4 8.25H24v-5.29a2.962 2.962 0 0 0-1.825-2.741 3.044 3.044 0 0 0-1.129-.22zm2.11 2.806h3.476a.11.11 0 0 1 .11.112V7.2h-4.354z"/></g>
+        <path d="M0 181v8" stroke="#80CAFF" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">VirtualBox</text>
+      </g>
+      <g transform="translate(788 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#A9D77F" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#A9D77F" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><path fill="#A9D77F" d="M.5 10.1a.505.505 0 00-.197.048.497.497 0 00-.25.68l1.138 2.475c.179.38.38.592.721.592.342 0 .542-.22.72-.592l1.003-2.186a.144.144 0 01.144-.092.16.16 0 01.157.16v2.118a.535.535 0 101.066 0v-1.73a.531.531 0 01.566-.552.52.52 0 01.541.551v1.73a.531.531 0 00.53.593.539.539 0 00.535-.592v-1.73a.531.531 0 01.564-.552.52.52 0 01.543.551v1.73a.531.531 0 00.528.593.535.535 0 00.535-.592v-1.969a1.234 1.234 0 00-1.283-1.23 1.647 1.647 0 00-1.14.486 1.26 1.26 0 00-1.095-.483 1.807 1.807 0 00-1.074.483 1.287 1.287 0 00-.961-.483 1.177 1.177 0 00-1.158.786l-.729 1.716-.933-2.203.011-.004A.505.505 0 00.5 10.1zm18.43.06a.27.27 0 00-.266.274h.002v3.142a.27.27 0 10.535 0v-1.222c0-1.037.571-1.56 1.27-1.643a.266.266 0 00.238-.274.258.258 0 00-.266-.269 1.465 1.465 0 00-1.242.88v-.614a.266.266 0 00-.271-.274zm-6.735.008a.273.273 0 00-.25.217l-.912 2.627-.902-2.62a.28.28 0 00-.274-.22.266.266 0 00-.27.258.493.493 0 00.034.144l1.09 3.037.02-.007a.319.319 0 00.298.242.3.3 0 00.293-.242l.903-2.583.896 2.583a.3.3 0 00.293.242h.018a.319.319 0 00.293-.242l1.097-3.038a.512.512 0 00.033-.144.258.258 0 00-.265-.25.262.262 0 00-.258.209l-.918 2.63-.904-2.626a.285.285 0 00-.278-.217h-.025a.273.273 0 00-.012 0zm10.168.008a1.75 1.75 0 00-1.691 1.851 1.765 1.765 0 001.76 1.858l-.008.013a1.784 1.784 0 001.33-.539.228.228 0 00.082-.17.228.228 0 00-.379-.168 1.435 1.435 0 01-1.018.415 1.237 1.237 0 01-1.24-1.207h2.555a.247.247 0 00.246-.247c0-.945-.593-1.806-1.637-1.806zm-5.744.002a1.571 1.571 0 00-.158.006 2.384 2.384 0 00-1.078.205.22.22 0 00-.143.222.24.24 0 00.235.229.266.266 0 00.095-.024 1.822 1.822 0 01.834-.162c.691 0 1.07.334 1.07.979v.125a3.796 3.796 0 00-1.103-.15c-.892 0-1.52.4-1.52 1.16l-.003-.004c0 .736.671 1.117 1.34 1.117a1.575 1.575 0 001.298-.62v.343a.247.247 0 00.254.25.254.254 0 00.258-.262v-1.983a1.416 1.416 0 00-.379-1.046 1.571 1.571 0 00-1-.385zm5.719.43c.714 0 1.085.565 1.139 1.214h-2.278a1.222 1.222 0 011.139-1.215zm-5.885 1.382a3.75 3.75 0 011.057.153V12.49c0 .57-.539.973-1.2.973-.485 0-.904-.261-.904-.713 0-.467.375-.76 1.047-.76Z"/></g>
+        <path d="M0 181v8" stroke="#A9D77F" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">VMware Fusion</text>
+      </g>
+    </g>
+    <g transform="translate(0 792)">
+      <rect x="1" y="1" width="1048" height="249" rx="23" fill="url(#panel)" stroke="#555071" stroke-width="2"/>
+      <path d="M37 47h25" stroke="#FFB98B" stroke-width="3" stroke-linecap="round"/>
+      <text x="80" y="57" fill="#FFB98B" font-size="36" font-weight="700">IT support &amp; security</text>
+      <path d="M31 132h988" stroke="#8274AC" stroke-opacity="0.68" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <g transform="translate(175 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#80F1C9" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#80F1C9" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#80F1C9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="#1C1930"/><circle cx="15" cy="12" r="2" fill="#1C1930"/><circle cx="10" cy="18" r="2" fill="#1C1930"/></g></g>
+        <path d="M0 181v8" stroke="#80F1C9" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">System configuration</text>
+      </g>
+      <g transform="translate(525 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#CDB9FF" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#CDB9FF" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#CDB9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M6 3h8l4 4v14H6V3Zm8 0v5h4M9 12h6m-6 4h6"/></g></g>
+        <path d="M0 181v8" stroke="#CDB9FF" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">Technical documentation</text>
+      </g>
+      <g transform="translate(875 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#FFB98B" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#FFB98B" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#FFB98B" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="m12 3 7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3Zm0 5v4m0 3v.25"/></g></g>
+        <path d="M0 181v8" stroke="#FFB98B" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">Phishing analysis</text>
+      </g>
+    </g>
+    <g transform="translate(0 1056)">
+      <rect x="1" y="1" width="1048" height="249" rx="23" fill="url(#panel)" stroke="#555071" stroke-width="2"/>
+      <path d="M37 47h25" stroke="#A9D77F" stroke-width="3" stroke-linecap="round"/>
+      <text x="80" y="57" fill="#A9D77F" font-size="36" font-weight="700">Currently learning</text>
+      <path d="M31 132h988" stroke="#8274AC" stroke-opacity="0.68" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <g transform="translate(263 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#F58CA5" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#F58CA5" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><path fill="#F58CA5" d="M16.009 13.386c1.577 0 3.86-.326 3.86-2.202a1.765 1.765 0 0 0-.04-.431l-.94-4.08c-.216-.898-.406-1.305-1.982-2.093-1.223-.625-3.888-1.658-4.676-1.658-.733 0-.947.946-1.822.946-.842 0-1.467-.706-2.255-.706-.757 0-1.25.515-1.63 1.576 0 0-1.06 2.99-1.197 3.424a.81.81 0 0 0-.028.245c0 1.162 4.577 4.974 10.71 4.974m4.101-1.435c.218 1.032.218 1.14.218 1.277 0 1.765-1.984 2.745-4.593 2.745-5.895.004-11.06-3.451-11.06-5.734a2.326 2.326 0 0 1 .19-.925C2.746 9.415 0 9.794 0 12.217c0 3.969 9.405 8.861 16.851 8.861 5.71 0 7.149-2.582 7.149-4.62 0-1.605-1.387-3.425-3.887-4.512"/></g>
+        <path d="M0 181v8" stroke="#F58CA5" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">RHEL-based Linux</text>
+      </g>
+      <g transform="translate(788 0)">
+        <circle cy="132" r="46" fill="#1C1930" stroke="#FFB98B" stroke-opacity="0.58" stroke-width="2"/>
+        <circle cy="132" r="39" fill="#FFB98B" fill-opacity="0.08"/>
+        <g transform="translate(-24 108) scale(2)"><path fill="#FFB98B" d="M23.682 2.406c-.001-.149-.097-.187-.24-.189h-.25v.659h.108v-.282h.102l.17.282h.122l-.184-.29c.102-.012.175-.065.172-.18zm-.382.096v-.193h.13c.06-.002.145.011.143.089.005.09-.08.107-.153.103h-.12zM21.851 1.49c1.172 1.171-2.077 6.319-2.626 6.869-.549.548-1.944.044-3.115-1.128-1.172-1.171-1.676-2.566-1.127-3.115.549-.55 5.697-3.798 6.868-2.626zM1.652 6.61C.626 4.818-.544 2.215.276 1.395c.81-.81 3.355.319 5.144 1.334A11.003 11.003 0 0 0 1.652 6.61zm18.95.418a10.584 10.584 0 0 1 1.368 5.218c0 5.874-4.762 10.636-10.637 10.636C5.459 22.882.697 18.12.697 12.246.697 6.371 5.459 1.61 11.333 1.61c1.771 0 3.441.433 4.909 1.199-.361.201-.69.398-.969.574-.428-.077-.778-.017-.998.202-.402.402-.269 1.245.263 2.2.273.539.701 1.124 1.25 1.674.103.104.208.202.315.297 1.519 1.446 3.205 2.111 3.829 1.486.267-.267.297-.728.132-1.287.167-.27.35-.584.538-.927zm2.814-5.088c-.322 0-.584.266-.584.595s.261.595.584.595c.323 0 .584-.266.584-.595s-.261-.595-.584-.595zm0 1.087c-.252 0-.457-.22-.457-.492s.204-.492.457-.492c.252 0 .457.22.457.492s-.204.492-.457.492z"/></g>
+        <path d="M0 181v8" stroke="#FFB98B" stroke-width="2" stroke-linecap="round"/>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">FreeBSD</text>
+      </g>
+    </g>
+  </g>
+</svg>
