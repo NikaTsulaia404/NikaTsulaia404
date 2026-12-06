@@ -47,7 +47,7 @@
         <circle cy="132" r="39" fill="#A9D77F" fill-opacity="0.08"/>
         <g transform="translate(-24 108) scale(2)"><g fill="none" stroke="#A9D77F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 12l2-2 2 1 2-3"/></g></g>
         <path d="M0 181v8" stroke="#A9D77F" stroke-width="2" stroke-linecap="round"/>
-        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">Troubleshooting</text>
+        <text x="0" y="223" text-anchor="middle" fill="#F5EEFF" font-size="29" font-weight="650">Diagnostics</text>
       </g>
     </g>
     <g transform="translate(0 264)">
